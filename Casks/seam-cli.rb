@@ -2,11 +2,11 @@ cask "seam-cli" do
   arch arm: "arm64", intel: "x64"
   os macos: "darwin", linux: "linux"
 
-  version "0.73.0"
-  sha256 arm:          "611cb0e30324ed1b20b1a7c9a8845f4527df623d72c3102bbc798be5b9e98986",
-         intel:        "55dd1f4f59d44daaf8082ee34ba1cc298e84f50cd1c3b1ef9a593a9ee1a05e0c",
-         arm64_linux:  "3a4e9ba98f68a08ff7c015ae9917aefba7a2a76c93f822a6be84f1d50e4fd03f",
-         x86_64_linux: "d74da7c01159d031cb09a94d43e073d3e40c2d7ffbc442d5364557357bd81e82"
+  version "0.73.1"
+  sha256 arm:          "81a5b2857835161f6cbcea97401123480708cef4eb864f0176ee5e7b2a2f631a",
+         intel:        "b51c4c3f1b33915b36b65b8abb83be7102cfeabf480badc95456e8399130329d",
+         arm64_linux:  "879481b2534925fdd8c0d0eb29f67a3b1f7a618ba0ab051ac41a072bc5c90ac0",
+         x86_64_linux: "29021df7efed09320a6ff7ec9e57987d762069b32cf33c7b87bb1c6439261dc3"
 
   on_macos do
     zap trash: [
